@@ -56,8 +56,7 @@
     var lastName = form.querySelector('#last_name').value.trim();
     formData.set('_subject', 'New website inquiry - ' + firstName + ' ' + lastName);
 
-    // TODO: Replace email with FormSubmit random string when available
-    fetch('https://formsubmit.co/ajax/help@langfordramos.com', {
+    fetch('https://formsubmit.co/ajax/f5e8d926c276cfdd1b110aeee26fbab5', {
       method: 'POST',
       body: formData,
       headers: {
