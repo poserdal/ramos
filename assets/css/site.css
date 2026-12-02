@@ -636,6 +636,26 @@ a {
   opacity: 0.8;
 }
 
+.sms-asterisk {
+  color: var(--accent);
+}
+
+.sms-disclosure {
+  margin-top: 2rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--field);
+  font-size: 0.8125rem;
+  opacity: 0.75;
+}
+
+.sms-disclosure p {
+  margin-bottom: 0.5rem;
+}
+
+.sms-disclosure p:last-child {
+  margin-bottom: 0;
+}
+
 .form-submit-row {
   display: flex;
   justify-content: stretch;
